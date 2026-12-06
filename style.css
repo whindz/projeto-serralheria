@@ -55,6 +55,20 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--latao); outline-o
   white-space: nowrap;
 }
 
+.topo-lado { display: flex; align-items: center; gap: 0.5rem; }
+.insta-icone {
+  display: grid;
+  place-items: center;
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 50%;
+  background: #e8eef3;
+  color: var(--aco-escuro);
+  transition: background 0.15s;
+}
+.insta-icone:hover { background: #d6e0e8; }
+.insta-icone svg { width: 1.2rem; height: 1.2rem; }
+
 /* Abertura: foto de fundo (ou barras de portão enquanto não há foto) */
 .hero {
   display: flex;
@@ -204,6 +218,24 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--latao); outline-o
 .contato h2 { margin-bottom: 0.4rem; }
 .contato p { margin: 0 auto; max-width: 26rem; color: #dbe5ec; }
 .contato .acoes { margin-top: 1.25rem; }
+
+/* Instagram */
+.redes { margin-top: 1rem; }
+.insta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.1rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+.insta:hover { background: rgba(255, 255, 255, 0.24); }
+.insta svg { width: 1.35rem; height: 1.35rem; flex: none; }
 
 /* Rodapé */
 .rodape { padding: 0 1.1rem 5.5rem; text-align: center; color: var(--suave); font-size: 0.78rem; line-height: 1.5; }
